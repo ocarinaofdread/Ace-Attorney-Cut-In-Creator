@@ -4,7 +4,6 @@ declare global {
     interface Window {
         StyleListener: IStyleListener;
         RenderListener: IRenderListener;
-        GIF: sGIF;
         gameInstance: IUnityInstance;
     }
 

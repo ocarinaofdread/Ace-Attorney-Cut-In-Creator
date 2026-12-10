@@ -72,11 +72,17 @@
                 };
 
                 window.gameInstance = null;
+                var progressBar = document.createElement('p');
+                progressBar.id = 'progressBar';
+
+                document.body.appendChild(progressBar);
 
                 createUnityInstance(canvas, config, (progress) => {
+                    progressBar.textContent = "Loading Unity... " + Math.round(100 * progress) + "%";
                     console.log("Loading progress: " + (100 * progress) + "%");
                 }).then((unityInstance) => {
                     window.gameInstance = unityInstance;
+                    document.body.removeChild(progressBar);
                     document.querySelector("#style").disabled = false;
                     console.log("Unity instance successfully created!");
                 }).catch((message) => {
