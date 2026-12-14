@@ -4,7 +4,7 @@ A web tool developed by ocarinaofdread.
 ## How to Use
 1. Select your preferred file type. Please have patience while Unity loads!
    - **WebP** animations are smaller in file-size and support smooth transparency and millions of colors.
-   - **GIF** animations are larger and include less animations, but upscale far better for something like DS animations.
+   - **GIF** animations are larger and include less colors, but upscale far better for something like DS animations.
 2. Select a **style** from the "Style" dropdown.
 3. Choose your preferred animation **FPS and resolution** (720p + 30fps is recommended for HD, and 768p + 30fps is recommended for DS).
 4. Select whether you'd like to include **Spoiler sprites** in the cut-in dropdowns. Use this feature at your own discretion.
