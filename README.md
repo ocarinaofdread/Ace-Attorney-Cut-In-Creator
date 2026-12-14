@@ -26,6 +26,9 @@ This is not in any way affiliated with CAPCOM. The rights of Ace Attorney, its c
 Please feel free to report any issues on the [Issues page](https://github.com/ocarinaofdread/Ace-Attorney-Cut-In-Creator/issues).
 
 ## Developer Log
+December 9, 2026
+> Refactored the project from JavaScript to TypeScript.
+
 November 24, 2026
 > Added the DS style as well as .GIF support via GIF.js. Huge thanks to @jnordberg for the assist.
 
